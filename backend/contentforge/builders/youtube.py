@@ -2,7 +2,6 @@ from contentforge.builders.base import PromptBuilder
 
 
 class YouTubePromptBuilder(PromptBuilder):
-
     def build(
         self,
         prompt: str,

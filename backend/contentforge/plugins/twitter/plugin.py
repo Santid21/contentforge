@@ -3,7 +3,6 @@ from contentforge.plugins.base import Plugin
 
 
 class TwitterPlugin(Plugin):
-
     name = "twitter"
 
     def __init__(self):

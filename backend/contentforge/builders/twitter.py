@@ -2,7 +2,6 @@ from contentforge.builders.base import PromptBuilder
 
 
 class TwitterPromptBuilder(PromptBuilder):
-
     def build(
         self,
         prompt: str,

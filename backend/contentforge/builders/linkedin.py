@@ -2,7 +2,6 @@ from contentforge.builders.base import PromptBuilder
 
 
 class LinkedInPromptBuilder(PromptBuilder):
-
     def build(
         self,
         prompt: str,

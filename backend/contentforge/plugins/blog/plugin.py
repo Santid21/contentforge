@@ -3,7 +3,6 @@ from contentforge.plugins.base import Plugin
 
 
 class BlogPlugin(Plugin):
-
     name = "blog"
 
     def __init__(self):

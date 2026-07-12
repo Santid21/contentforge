@@ -11,6 +11,8 @@ class GeneratedContent(BaseModel):
 
     id: UUID
 
+    user_id: UUID
+
     plugin: str
 
     provider: str

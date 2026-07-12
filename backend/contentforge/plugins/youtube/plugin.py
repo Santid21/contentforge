@@ -3,7 +3,6 @@ from contentforge.plugins.base import Plugin
 
 
 class YouTubePlugin(Plugin):
-
     name = "youtube"
 
     def __init__(self):

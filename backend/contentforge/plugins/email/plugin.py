@@ -3,7 +3,6 @@ from contentforge.plugins.base import Plugin
 
 
 class EmailPlugin(Plugin):
-
     name = "email"
 
     def __init__(self):

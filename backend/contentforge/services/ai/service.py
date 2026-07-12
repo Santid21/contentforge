@@ -1,4 +1,5 @@
 from datetime import datetime
+from uuid import UUID
 from uuid import uuid4
 
 from contentforge.engines.ai import ai_manager
@@ -18,6 +19,7 @@ class AIService:
         provider_name: str,
         plugin_name: str,
         prompt: str,
+        user_id: UUID,
     ) -> GeneratedContent:
 
         provider = ai_manager.get(provider_name)
@@ -31,6 +33,7 @@ class AIService:
 
         generated = GeneratedContent(
             id=uuid4(),
+            user_id=user_id,
             plugin=plugin_name,
             provider=provider_name,
             prompt=prompt,
@@ -38,7 +41,9 @@ class AIService:
             created_at=datetime.now(),
         )
 
-        await content_repository.save(generated)
+        await content_repository.save(
+            generated,
+        )
 
         return generated
 

@@ -16,9 +16,7 @@ class Settings(BaseSettings):
 
     APP_VERSION: str = "0.1.0"
 
-    APP_DESCRIPTION: str = (
-        "AI Powered Content Automation Platform"
-    )
+    APP_DESCRIPTION: str = "AI Powered Content Automation Platform"
 
     API_PREFIX: str = "/api"
 
@@ -39,26 +37,19 @@ class Settings(BaseSettings):
 
     db_name: str = "contentforge"
 
-
     # -------------------------------------------------
     # Redis
     # -------------------------------------------------
 
-    REDIS_URL: str = (
-        "redis://localhost:6379"
-    )
+    REDIS_URL: str = "redis://localhost:6379"
 
     # -------------------------------------------------
     # Ollama
     # -------------------------------------------------
 
-    OLLAMA_URL: str = (
-        "http://localhost:11434"
-    )
+    OLLAMA_URL: str = "http://localhost:11434"
 
-    OLLAMA_DEFAULT_MODEL: str = (
-        "llama3.2:3b"
-    )
+    OLLAMA_DEFAULT_MODEL: str = "llama3.2:3b"
 
     # -------------------------------------------------
     # OpenAI
@@ -106,4 +97,3 @@ def get_settings() -> Settings:
 
 
 settings = get_settings()
-

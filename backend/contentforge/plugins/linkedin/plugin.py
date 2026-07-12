@@ -3,7 +3,6 @@ from contentforge.plugins.base import Plugin
 
 
 class LinkedInPlugin(Plugin):
-
     name = "linkedin"
 
     def __init__(self):
